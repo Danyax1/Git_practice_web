@@ -5,9 +5,24 @@
     <title>Hello</title>
     {% load static %}
     <link rel="stylesheet" href="{% static '/hello/style.css' %}" >
+    <style>
+        .notToClick{
+            border: none;
+            margin: 20px;
+            padding: 10px 20px;
+            font-family: "Arial";
+            color: red;
+            font-size: 2em;
+            transition: 0.05s;
+        }
+        .notToClick:hover{
+            background-color: darkslategray;
+        }
+    </style>
 </head>
 <body>
-    <h1 class="title">Hello, world!</h1>
+    <h1 class="title">uraaaaaaaaaaa nayshov</h1>
+    <button class="notToClick" onclick="alert('why')"> Don't click! </button>
 </body>
 </html>
 
